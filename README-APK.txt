@@ -1,0 +1,1 @@
+UniChat Android APK project\n\n1) Put this repository on GitHub.\n2) Actions tab > workflow "Build UniChat APK" > Run workflow.\n3) Download the APK artifact.\n\nThe APK is a WebView launcher for your UniChat server. It requires the backend to be deployed/hosted and reachable. It does not embed the Node server.\nIn the app, enter your server URL and tap Connect.\n
